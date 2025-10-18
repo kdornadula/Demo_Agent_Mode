@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs and runtime files
+*.log
+
+# Node
+node_modules/
+
+# Misc
+/tmp/
+
+# Teaching / generated guides (do not commit)
+REQUIRED_FILES.md
+TEACHING_GUIDE.md
+USER_GUIDE.md
